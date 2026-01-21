@@ -1,0 +1,9 @@
+{
+	"appId": "com.pamukcu.sarrafiye",
+	"appName": "Pamukçu Sarrafiye",
+	"webDir": "dist/public",
+	"server": {
+		"url": "http://185.33.234.33:5001",
+		"cleartext": true
+	}
+}
